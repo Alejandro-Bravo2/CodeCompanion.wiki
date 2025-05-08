@@ -1,1 +1,1 @@
-# Welcome to the CodeCompanion Wiki
+# Welcome to the CodeCompanion Wiki
