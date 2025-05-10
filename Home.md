@@ -7,4 +7,4 @@ For a thorough look at CodeCompanion functions, parameters, and how everything w
 
 ## Devlog
 
-
+If you're interested in following the development journey of CodeCompanion, be sure to check out the [Devlog](https://github.com/Alejandro-Bravo2/CodeCompanion/blob/main/docs/main.html). This page will contain all the entries from the development log, offering insights into the challenges, solutions, and thought processes behind the project.
